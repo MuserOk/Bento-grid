@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" class="min-w-[375px] lg:max-w-[1440px]">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <link rel="stylesheet" href="./output.css">
+    <title>Frontend Mentor | Bento grid</title>
+</head>
+
+<body class="min-h-screen flex flex-col items-center gap-6">
+    <main class="flex-1 grid grid-cols-1 lg:grid-cols-[1fr_3fr] bg-[#f5f5f5] py-6 px-4 lg:py-20 lg:px-40 gap-6 font-dmsans">
+        <!--lg second column-->
+        <div class="lg:order-1 lg:grid lg:grid-rows-[2.2fr_0.8fr]  flex flex-col gap-6">
+            <!--lg first row internal-1-->
+            <div class="lg:grid lg:grid-cols-[2fr_1fr]  flex flex-col gap-6">
+                <!--lg firt column internal-2-->
+                <div class="lg:grid lg:grid-rows-[1.2fr_0.8fr]  flex flex-col gap-6">
+                    <div class="bg-[#7651dc] text-white p-6 rounded-lg flex flex-col lg:w-auto lg:h-auto justify-center items-center">
+                        <h1 class="pb-6 text-4xl lg:text-6xl text-center font-medium">Social Media <span class="text-[#d3a594]">10x</span> <em>Faster</em> with AI </h1>
+                        <img src="./assets/images/illustration-five-stars.webp" class="w-[60%]" alt="estrellas">
+                        <p>Over 4,000 5-star reviews</p>
+                    </div>
+                    <!--lg second row internal-3-->
+                    <div class="lg:grid lg:grid-cols-2 flex flex-col gap-6 lg:items-center">
+                        <div class="bg-white rounded-md lex flex-col justify-center p-2 lg:p-6 lg:w-auto lg:h-auto">
+                            <img class="lg:py-4" src="./assets/images/illustration-multiple-platforms.webp" alt="illustration-multiple-platforms">
+                            <h3 class="text-2xl lg:text-3xl font-medium">Manage multiple accounts and platforms.</h3>
+                        </div>
+                        <div class="bg-[#ffcc69] rounded-lg px-3 pt-3 flex flex-col gap-2 lg:justify-center lg:w-auto lg:h-auto">
+                            <h3 class="text-2xl lg:text-3xl font-medium">Maintain a consistent posting schedule.</h3>
+                            <img class="w-[60%]" src="./assets/images/illustration-consistent-schedule.webp" alt="illustration-consistent-schedule">
+                        </div>
+                    </div>
+                </div>
+
+                <!--lg second column internal-2-->
+                <div class="bg-[#dcd1fc] p-4 flex flex-col items-center lg:justify-center rounded-lg lg:p-10 lg:pr-0 lg:order-1 lg:w-auto lg:h-auto">
+                    <h3 class="text-2xl pb-4 pt-2 lg:text-4xl font-medium">Schedule to social media.</h3>
+                    <div class="lg:bg-white lg:rounded-bl-3xl lg:rounded-l-3xl">
+                        <img src="./assets/images/illustration-schedule-posts.webp" alt="illustration-schedule-posts">
+                    </div>
+                    <p class="text-center lg:text-start p-4 lg:text-xl">Optimize post timings to publish content at the perfect time for your audience.</p>
+                </div>
+            </div>
+            <!--lg second row internal-1-->
+            <div class="lg:grid lg:grid-cols-[0.5fr_1.5fr] lg:order-1 flex flex-col gap-6">
+                <div class="bg-[#7651dc] py-6 px-16 rounded-lg items-center flex flex-col lg:flex-row lg:justify-center gap-6 lg:order-1  lg:w-auto lg:h-auto">
+                    <img class="lg:w-[50%]" src="./assets/images/illustration-grow-followers.webp" alt="illustration-grow-followers">
+                    <h3 class="text-2xl lg:text-4xl font-medium">Grow followers with non-stop content.</h3>
+                </div>
+                <div class="bg-white rounded-lg p-6 flex flex-col items-start lg:justify-center lg:items-center gap-6  lg:w-auto lg:h-auto">
+                    <h3 class="text-5xl lg:text-7xl">>56% </h3>
+                    <p>faster audience growth</p>
+                    <img class="w-[60%]" src="./assets/images/illustration-audience-growth.webp" alt="illustration-audience-growth">
+                </div>
+            </div>
+        </div>
+        <!--lg first colum -->
+        <div class="lg:grid lg:grid-rows-2 flex flex-col gap-6">
+            <div class="bg-[#faeee2] p-6 lg:p-8 flex flex-col lg:items-center lg:justify-center gap-6 rounded-lg  lg:w-auto lg:h-auto">
+                <h3 class="text-2xl lg:text-4xl font-medium">Create and schedule content <span class="text-[#c3aaeb]"><em>quicker</em>.</span></h3>
+                <img class="w-[50%] lg:w-full" src="./assets/images/illustration-create-post.webp" alt="illustration-create-post">
+            </div>
+            <div class="bg-[#ffcc69] rounded-lg p-6 lg:p-8 flex flex-col lg:items-center lg:justify-center  gap-6  lg:w-auto lg:h-auto">
+                <h3 class="text-2xl lg:text-4xl font-medium">Write your content using AI.</h3>
+                <img class="w-[60%] lg:w-full" src="./assets/images/illustration-ai-content.webp" alt="illustration-ai-content">
+            </div>
+        </div>
+    </main>
+
+    <footer class="flex m-auto p-2">
+        Challenge by <a href="https://www.frontendmentor.io?ref=challenge" class="text-blue-600">Frontend Mentor</a>. Coded by <a href="https://github.com/MuserOk/Bento-grid" class="text-blue-700">MuserOk</a>.
+    </footer>
+</body>
+
+</html>
